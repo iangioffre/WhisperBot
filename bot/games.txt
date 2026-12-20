@@ -1,0 +1,104 @@
+# WhisperBot game defaults | One party per queue, including the organizer if they react.
+# Game | Players | Mode or suggested group | Optional aliases separated by commas
+# Curated multiplayer picks, not ranked. Flexible groups are suggestions.
+Party Games | unlimited | Open group | party
+Valorant | 5 | Competitive | val
+Counter-Strike 2 | 5 | Premier | cs2,csgo
+League of Legends | 5 | Summoner's Rift | lol,league
+Rocket League | 3 | Standard | rl
+Marvel Rivals | 6 | Standard
+Overwatch 2 | 5 | 5v5 role queue | ow,ow2
+Fortnite | 4 | Squads
+Apex Legends | 3 | Trios | apex
+Call of Duty: Warzone | 4 | Quads | wz,cod warzone
+Rainbow Six Siege | 5 | Ranked | r6,r6s
+Dota 2 | 5 | Standard
+ARC Raiders | 3 | Trios
+Helldivers 2 | 4 | Squad | hd2
+Minecraft | 4 | Suggested survival group | mc
+R.E.P.O. | 6 | Co-op | repo
+PEAK | 4 | Co-op
+Lethal Company | 4 | Standard crew
+Phasmophobia | 4 | Investigation | phas
+Dead by Daylight | 4 | Survivors | dbd
+PUBG: Battlegrounds | 4 | Squad
+The Finals | 3 | Cashout
+Hunt: Showdown 1896 | 3 | Trios
+Escape from Tarkov | 5 | PMC squad on Customs | eft
+Battlefield 6 | 4 | Squad | bf6
+Call of Duty: Black Ops 6 | 6 | 6v6 multiplayer | bo6,cod bo6
+Halo Infinite | 4 | Arena
+Destiny 2 | 3 | Strike | d2
+Warframe | 4 | Standard squad
+Deep Rock Galactic | 4 | Mission | drg
+Ready or Not | 5 | Co-op mission
+Left 4 Dead 2 | 4 | Campaign | l4d2
+Back 4 Blood | 4 | Campaign | b4b
+Warhammer 40,000: Darktide | 4 | Mission
+Warhammer: Vermintide 2 | 4 | Adventure
+Warhammer 40,000: Space Marine 2 | 3 | Operations
+Borderlands 3 | 4 | Campaign
+Borderlands 4 | 4 | Campaign
+Risk of Rain 2 | 4 | Co-op | ror2
+Gunfire Reborn | 4 | Adventure
+Remnant II | 3 | Campaign | remnant 2
+GTFO | 4 | Expedition
+Payday 2 | 4 | Heist
+Grand Theft Auto Online | 4 | Original heists after Fleeca | gta,gta v,gta 5
+Red Dead Online | 4 | Temporary posse | rdo
+Sea of Thieves | 4 | Galleon | sot
+No Man's Sky | 4 | Party | nms
+Rust | 4 | Suggested base group
+Valheim | 4 | Suggested survival group
+Terraria | 4 | Suggested adventure group
+Palworld | 4 | Hosted co-op
+Sons of the Forest | 8 | Hosted survival
+The Forest | 8 | PC co-op
+Raft | 4 | Suggested crew
+Grounded | 4 | Co-op
+Don't Starve Together | 6 | Default server | dst
+Project Zomboid | 4 | Suggested survival group
+7 Days to Die | 4 | Suggested survival group | 7dtd
+V Rising | 4 | Standard clan
+Enshrouded | 4 | Suggested adventure group
+Satisfactory | 4 | Factory co-op
+Factorio | 4 | Suggested factory group
+Stardew Valley | 4 | Farm co-op | sdv
+Core Keeper | 8 | Co-op
+Baldur's Gate 3 | 4 | Campaign | bg3
+Divinity: Original Sin 2 | 4 | Campaign | dos2
+Diablo IV | 4 | Party | diablo 4,d4
+Path of Exile 2 | 6 | Party | poe2
+Path of Exile | 6 | Party | poe
+World of Warcraft | 5 | Dungeon | wow
+Final Fantasy XIV | 4 | Light party | ffxiv,ff14
+Guild Wars 2 | 5 | Fractal | gw2
+The Elder Scrolls Online | 4 | Dungeon | eso
+Lost Ark | 4 | Guardian raid
+Monster Hunter Wilds | 4 | Hunt | mh wilds
+Monster Hunter: World | 4 | Hunt | mhw
+Monster Hunter Rise | 4 | Hub quest | mhr
+Elden Ring Nightreign | 3 | Trio expedition
+Elden Ring | 3 | Host and two summons
+It Takes Two | 2 | Co-op
+Split Fiction | 2 | Co-op
+A Way Out | 2 | Co-op
+Portal 2 | 2 | Co-op campaign
+Overcooked! 2 | 4 | Kitchen co-op
+PlateUp! | 4 | Restaurant co-op
+Content Warning | 4 | Film crew
+Among Us | 10 | Suggested classic lobby
+Fall Guys | 4 | Squads
+Gang Beasts | 8 | Online brawl
+Party Animals | 8 | Custom lobby
+Pummel Party | 8 | Board game
+Golf With Your Friends | 6 | Suggested group
+Tabletop Simulator | 4 | Suggested game night
+Brawlhalla | 2 | Ranked doubles
+Street Fighter 6 | 2 | Versus | sf6
+Tekken 8 | 2 | Versus
+Super Smash Bros. Ultimate | 2 | Singles | smash,ssbu
+Age of Empires II: Definitive Edition | 4 | 4v4 team | aoe2
+Age of Empires IV | 4 | 4v4 team | aoe4
+Civilization VI | 4 | Suggested multiplayer group | civ6,civ 6
+StarCraft II | 2 | 2v2 team | sc2

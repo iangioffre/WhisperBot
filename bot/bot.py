@@ -8,6 +8,7 @@ import os
 import re
 from dotenv import load_dotenv
 from typing import Optional
+from game_queue import GameQueues
 
 class Bot(commands.Bot):
     def __init__(self):
@@ -18,6 +19,7 @@ class Bot(commands.Bot):
         super().__init__(command_prefix = '$', intents = intents)
 
     async def setup_hook(self):
+        await self.add_cog(GameQueues(self))
         await self.tree.sync() # global sync, for guild specific sync (faster), add parameter guild = discord.Object(id = [GUILD_ID])
         print(f"Synced slash commands for {self.user}.")
 
@@ -236,7 +238,7 @@ async def on_raw_reaction_add(payload):
     pattern = re.compile(':(.*):')
     member = payload.member
     
-    if member.bot:
+    if member is None or member.bot:
         return
     if g_reactions.get(guild_id) is None:
         return
@@ -270,9 +272,9 @@ async def on_raw_reaction_remove(payload):
     reaction_key = reaction
     pattern = re.compile(':(.*):')
     guild = bot.get_guild(payload.guild_id)
-    member = guild.get_member(payload.user_id)
+    member = guild.get_member(payload.user_id) if guild else None
     
-    if member.bot:
+    if member is None or member.bot:
         return
     if g_reactions.get(guild_id) is None:
         return
